@@ -1,0 +1,6 @@
+{
+  "VERSION": "20261225",
+  "FINGERPRINT": "google/yogi_beta/yogi:DEV/DP21.261204.009/17239458:user/release-keys",
+  "SECURITY_PATCH": "2026-12-05",
+  "DEVICE_INITIAL_SDK_INT": "37"
+}
